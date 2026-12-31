@@ -1,1 +1,54 @@
 /*  your css code here. If applicable */
+body {
+            background-color: rgb(204, 204, 204);
+            font-family: Arial, sans-serif;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .playlist {
+            background-color: white;
+            padding: 25px 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            width: 90%;
+            margin: auto;
+            min-height: 190px;
+        }
+
+        ul {
+            padding: 0;
+        }
+
+        li {
+            list-style-type: none;
+            margin: 10px 0;
+        }
+
+        a {
+            text-decoration-line: none;
+            color: black;
+        }
+
+        .player_one,
+        .player_two {
+            background-color: rgb(255, 255, 255);
+            padding: 0;
+            border-radius: 10px;
+            width: 100%;
+        }
+
+        .player-card {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            width: 80%;
+            margin: auto;
+        }
+
+        .player_one {
+            aspect-ratio: 16 / 9;
+        }
